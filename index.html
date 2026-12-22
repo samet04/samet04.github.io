@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Samet Azak – Projekte</title>
+  <meta name="description" content="Projekte von Samet Azak: Wettermonitor, Aircraft Monitor, ascii//live, Eventone und Bambu Printer Monitor.">
+  <meta property="og:title" content="Samet Azak – Projekte">
+  <meta property="og:description" content="Dashboards für die Wand, Hintergründe für Windows und Klang für Android.">
+  <meta property="og:url" content="https://samet04.github.io/">
+  <meta property="og:image" content="https://samet04.github.io/img/wetter-1.webp">
+  <link rel="canonical" href="https://samet04.github.io/">
+  <meta name="theme-color" content="#0f0f10">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f0f10'/%3E%3Ctext x='8' y='44' font-family='monospace' font-weight='700' font-size='30' fill='%23ececee'%3Es%3Ctspan fill='%23e9be43'%3E//%3C/tspan%3E%3C/text%3E%3C/svg%3E">
+  <script>(function(){var d=document.documentElement,s;d.classList.add('js');try{s=localStorage.getItem('sa-lang')}catch(e){}d.lang=s||(/^de\b/i.test(navigator.language||'de')?'de':'en')})()</script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav" id="nav">
+    <a class="wordmark" href="#top" aria-label="Samet Azak">samet<em>//</em>azak</a>
+    <nav class="links"><a href="#wetter">Wettermonitor</a><a href="#aircraft">Aircraft Monitor</a><a href="#asciilive">ascii//live</a><a href="#eventone">Eventone</a><a href="#bambu">Bambu Monitor</a></nav>
+    <div class="nav-right">
+      <button class="lang" id="lang" type="button">EN</button>
+      <a class="gh" href="https://github.com/samet04" aria-label="GitHub"><svg viewBox="0 0 16 16"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
+    </div>
+  </header>
+  <main>
+  <!-- Start: ASCII-Szenen zu jedem Projekt (site.js) -->
+  <section class="hero" id="top">
+    <canvas id="ascii" aria-hidden="true"></canvas>
+    <div class="hero-shade"></div>
+    <div class="hero-inner">
+      <p class="kicker"><span data-l="de">Projekte</span><span data-l="en">Projects</span></p>
+      <h1>Samet Azak</h1>
+      <p class="lead"><span data-l="de">Ich baue Dashboards für die Wand, Hintergründe für Windows und Klang für Android.</span><span data-l="en">I build dashboards for the wall, wallpapers for Windows and sound for Android.</span></p>
+      <div class="cta"><a class="btn primary" href="#wetter"><span data-l="de">Projekte ansehen</span><span data-l="en">See projects</span></a><a class="btn" href="https://github.com/samet04">GitHub</a></div>
+    </div>
+    <div class="caption"><span><span data-l="de">läuft gerade:</span><span data-l="en">now showing:</span></span> <a id="now" href="#wetter">Wettermonitor</a><button id="pause" type="button"><svg class="i-pause" viewBox="0 0 12 12"><path d="M2 1h3v10H2zM7 1h3v10H7z"/></svg><svg class="i-play" viewBox="0 0 12 12"><path d="M2.5 1v10l8-5z"/></svg></button></div>
+  </section>
+
+  <section class="section" id="wetter" data-repo="wettermonitor"><div class="wrap split">
+    <div class="reveal">
+      <p class="kicker">Docker / Raspberry Pi</p>
+      <h2>Wettermonitor</h2>
+      <p class="sub"><span data-l="de">Das Wetter an der Wand: ein Dashboard für Wandbildschirme, alte Tablets und den Raspberry Pi.</span><span data-l="en">The weather on your wall: a dashboard for wall displays, old tablets and the Raspberry Pi.</span></p>
+      <ul class="ticks"><li><span data-l="de">Animierte Wetterszenen</span><span data-l="en">Animated weather scenes</span></li><li><span data-l="de">Offizielles Regenradar und Warnungen</span><span data-l="en">Official rain radar and warnings</span></li><li><span data-l="de">Home Assistant, wenn du es nutzt</span><span data-l="en">Home Assistant, if you use it</span></li></ul>
+      <div class="cta"><a class="btn primary" href="wettermonitor/"><span data-l="de">Zur Website</span><span data-l="en">Visit website</span></a><a class="btn" href="https://github.com/samet04/wettermonitor">GitHub</a></div>
+    </div>
+    <a class="frame reveal late" href="wettermonitor/" tabindex="-1" aria-hidden="true"><span class="frame-bar"><span></span><span></span><span></span><em>wettermonitor</em></span><span class="frame-view"><img src="img/wetter-1.webp" alt="" loading="lazy"><img class="two" src="img/wetter-2.webp" alt="" loading="lazy"></span></a>
+  </div></section>
+
+  <section class="section alt" id="aircraft" data-repo="aircraft-monitor"><div class="wrap split flip">
+    <div class="reveal">
+      <p class="kicker">Docker / Raspberry Pi</p>
+      <h2>Aircraft Monitor</h2>
+      <p class="sub"><span data-l="de">Zeigt live, welche Flugzeuge gerade über dein Zuhause fliegen.</span><span data-l="en">Shows live which aircraft are flying over your home.</span></p>
+      <ul class="ticks"><li><span data-l="de">Acht Ansichten, vom Radar bis zur Abflugtafel</span><span data-l="en">Eight views, from radar to departure board</span></li><li><span data-l="de">Steuerung per Handy</span><span data-l="en">Controlled from your phone</span></li><li><span data-l="de">Sieben Sprachen, ohne Konto und Cloud</span><span data-l="en">Seven languages, no account, no cloud</span></li></ul>
+      <div class="cta"><a class="btn primary" href="https://github.com/samet04/aircraft-monitor"><span data-l="de">Auf GitHub ansehen</span><span data-l="en">View on GitHub</span></a></div>
+    </div>
+    <a class="frame reveal late" href="https://github.com/samet04/aircraft-monitor" tabindex="-1" aria-hidden="true"><span class="frame-bar"><span></span><span></span><span></span><em>aircraft-monitor</em></span><span class="frame-view"><img src="img/aircraft-1.webp" alt="" loading="lazy"><img class="two" src="img/aircraft-2.webp" alt="" loading="lazy"></span></a>
+  </div></section>
+
+  <section class="section" id="asciilive" data-repo="AsciiLive"><div class="wrap split">
+    <div class="reveal">
+      <p class="kicker">Windows 10 / 11</p>
+      <h2>ascii<em style="font-style:normal;color:var(--brand)">//</em>live</h2>
+      <p class="sub"><span data-l="de">Animierte Desktop-Hintergründe, komplett aus ASCII-Zeichen gezeichnet.</span><span data-l="en">Animated desktop wallpapers, drawn entirely with ASCII characters.</span></p>
+      <ul class="ticks"><li><span data-l="de">52 Szenen, einige reagieren auf die Maus</span><span data-l="en">52 scenes, some react to the mouse</span></li><li><span data-l="de">Kachel-Editor für den eigenen Desktop</span><span data-l="en">Tile editor for your own desktop</span></li><li><span data-l="de">Playlist mit automatischem Wechsel</span><span data-l="en">Playlist that switches automatically</span></li></ul>
+      <div class="cta"><a class="btn primary" href="AsciiLive/"><span data-l="de">Zur Website</span><span data-l="en">Visit website</span></a><a class="btn" href="https://github.com/samet04/AsciiLive">GitHub</a></div>
+    </div>
+    <a class="frame reveal late" href="AsciiLive/" tabindex="-1" aria-hidden="true"><span class="frame-bar"><span></span><span></span><span></span><em>asciilive</em></span><span class="frame-view" style="aspect-ratio:7/3"><video id="clip" src="img/asciilive.mp4" poster="img/asciilive.webp" muted loop playsinline preload="metadata"></video></span></a>
+  </div></section>
+
+  <section class="section alt" id="eventone" data-repo="Eventone"><div class="wrap split flip">
+    <div class="reveal">
+      <p class="kicker">Android 9+</p>
+      <h2>Eventone</h2>
+      <p class="sub"><span data-l="de">Equalizer und Klangbearbeitung für alles, was auf dem Handy Ton abspielt.</span><span data-l="en">Equalizer and sound processing for everything that plays audio on your phone.</span></p>
+      <ul class="ticks"><li><span data-l="de">Funktioniert ohne Root</span><span data-l="en">Works without root</span></li><li><span data-l="de">AutoEQ-Suche für Kopfhörer</span><span data-l="en">AutoEQ search for headphones</span></li><li><span data-l="de">Hall, Surround und Dynamik</span><span data-l="en">Reverb, surround and dynamics</span></li></ul>
+      <div class="cta"><a class="btn primary" href="https://github.com/samet04/Eventone"><span data-l="de">Auf GitHub ansehen</span><span data-l="en">View on GitHub</span></a></div>
+    </div>
+    <div class="phones reveal late"><img src="img/eventone-1.webp" width="628" height="1182" alt="Eventone: Equalizer" loading="lazy"><img src="img/eventone-2.webp" width="628" height="1182" alt="Eventone: Hall und Surround" loading="lazy"></div>
+  </div></section>
+
+  <section class="section" id="bambu" data-repo="bambu-printer-monitor"><div class="wrap split">
+    <div class="reveal">
+      <p class="kicker">Docker / Home Assistant</p>
+      <h2>Bambu Printer Monitor</h2>
+      <p class="sub"><span data-l="de">Live-Dashboard für 3D-Drucker von Bambu Lab, für Tablet, Monitor und Handy.</span><span data-l="en">Live dashboard for Bambu Lab 3D printers, on tablet, monitor and phone.</span></p>
+      <ul class="ticks"><li><span data-l="de">Livekamera, Temperaturen und AMS</span><span data-l="en">Live camera, temperatures and AMS</span></li><li><span data-l="de">Verlauf, Statistik und Kosten</span><span data-l="en">History, statistics and costs</span></li><li><span data-l="de">Push-Nachricht, wenn der Druck fertig ist</span><span data-l="en">Push notification when a print is done</span></li></ul>
+      <div class="cta"><a class="btn primary" href="https://github.com/samet04/bambu-printer-monitor"><span data-l="de">Auf GitHub ansehen</span><span data-l="en">View on GitHub</span></a></div>
+    </div>
+    <a class="frame reveal late" href="https://github.com/samet04/bambu-printer-monitor" tabindex="-1" aria-hidden="true"><span class="frame-bar"><span></span><span></span><span></span><em>bambu-printer-monitor</em></span><span class="frame-view"><img src="img/bambu-1.webp" alt="" loading="lazy"></span></a>
+  </div></section>
+
+  <!-- Öffentliche Repositories ohne eigenen Abschnitt erscheinen hier automatisch -->
+  <section class="section alt" id="weitere"><div class="wrap">
+    <h2 class="reveal"><span data-l="de">Weitere Projekte</span><span data-l="en">More projects</span></h2>
+    <ul class="cells reveal" id="list"><li data-repo="minecraft-texturepack"><a href="https://github.com/samet04/minecraft-texturepack"><h3>Minecraft-Texturepack</h3><p><span data-l="de">Ein Texturepack für Minecraft</span><span data-l="en">A texture pack for Minecraft</span></p></a></li></ul>
+  </div></section>
+  </main>
+  <footer class="foot"><div class="wrap"><span class="wordmark">samet<em>//</em>azak</span><span class="foot-links"><a href="https://github.com/samet04">GitHub</a><a href="https://www.instagram.com/sametazak.photography/">Instagram</a></span></div></footer>
+  <script src="site.js"></script>
+</body>
+</html>
